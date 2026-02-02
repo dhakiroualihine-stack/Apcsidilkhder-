@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بلدية سيدي لخضر</title>
+    <style>button:hover {
+    background-color: #219150; /* درجة أغمق من الأخضر */
+    cursor: pointer;
+    letter-spacing: 1px; /* تباعد بسيط بين الحروف يعطي جمالية */
+    transition: 0.4s;
+}
+input:focus, select:focus {
+    border-color: #27ae60 !important; /* أخضر جزائري */
+    box-shadow: 0 0 8px rgba(39, 174, 96, 0.3);
+    outline: none;
+    transform: scale(1.02); /* تكبير بسيط جداً للخانة */
+    transition: 0.3s; /* نعومة في الحركة */
+}
+
+        body { font-family: sans-serif; background-color: #f0f4f8; margin: 0; padding: 0; }
+        header { background: #1a5276; color: white; padding: 20px; text-align: center; border-bottom: 5px solid #27ae60; }
+        .box { max-width: 500px; margin: 20px auto; background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h2 { color: #1a5276; text-align: center; }
+        label { display: block; margin: 10px 0 5px; font-weight: bold; }
+        input, select { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; }
+        button { width: 100%; padding: 15px; background: #27ae60; color: white; border: none; border-radius: 8px; font-size: 1.1em; cursor: pointer; }
+        button:hover { background: #1e8449; }
+        footer { text-align: center; font-size: 0.8em; margin-top: 20px; color: #777; }
+    </style>
+</head>
+<body><div style="position: absolute; top: 10px; left: 10px; font-size: 25px;">🇩🇿</div>
+
+
+<header>
+    <h1>بلدية سيدي لخضر</h1>
+    <p>ولاية عين الدفلى</p>
+</header>
+
+<div class="box">
+    <h2>طلب وثيقة إدارية</h2>
+    <form action="https://formspree.io/f/mojlqpod" method="POST">
+    
+     <label>الاسم واللقب:</label>
+<input type="text" name="Full_Name" required>
+     <label for="birth_date">تاريخ الميلاد:</label>
+<input type="date" id="birth_date" name="Birth_Date" required 
+       style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; display: block;">
+<label>رقم التعريف الوطني (NIN):</label>
+<input type="number" name="NIN_Number" required>
+
+<label>نوع الوثيقة المطلوبة:</label>
+<select name="Document_Type">
+    <option value="شهادة ميلاد">شهادة ميلاد</option>
+    <option value="شهادة عائلية">شهادة عائلية</option>
+    <option value="شهادة إقامة">شهادة إقامة</option> <option value="عقد زواج">عقد زواج</option>
+</select>
+
+
+
+        <label>رقم الهاتف:</label>
+        <input type="tel" name="phone" required>
+
+        <button type="submit">إرسال الطلب</button>
+    </form>
+</div>
+
+<footer>
+    <p>قسم التطوير الرقمي و الابتكار - 2026&copy; 2026</p>
+</footer>
+
+</body><script>
+function showSuccessMessage() {
+    let seconds = 5;
+    document.body.innerHTML = `
+        <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; text-align: center; font-family: sans-serif; background-color: #f4f7f6; direction: rtl;">
+            <div style="background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 90%;">
+                <div style="font-size: 70px;">✅</div>
+                <h1 style="color: #2c3e50; margin-top: 20px;">تم إرسال طلبك بنجاح!</h1>
+                <p style="color: #7f8c8d; font-size: 18px;">شكراً لك.. تم تسجيل طلبك في نظام بلدية سيدي لخضر.</p>
+                <div style="margin-top: 20px; font-weight: bold; color: #e74c3c;">
+                    سيتم العودة للرئيسية خلال <span id="count">5</span> ثوانٍ...
+                </div>
+            </div>
+        </div>
+    `;
+
+    const interval = setInterval(() => {
+        seconds--;
+        document.getElementById('count').textContent = seconds;
+        if (seconds <= 0) {
+            clearInterval(interval);
+            location.reload();
+        }
+    }, 1000);
+}
+
+    // منع الزر الأيمن للفأرة
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+        alert("عذراً! حقوق الكود محفوظة لبلدية سيدي لخضر.");
+    });
+
+    // منع اختصارات لوحة التحكم للنسخ
+    document.onkeydown = function(e) {
+        if (e.ctrlKey && (e.keyCode === 67 || e.keyCode === 85)) {
+            alert("لا يمكن نسخ المصدر!");
+            return false;
+        }
+    };
+</script>
+
+      
+</script>
+
+</html>
+
+    
